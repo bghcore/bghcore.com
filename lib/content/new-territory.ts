@@ -8,7 +8,7 @@ export type WorkflowItem = {
 
 /** Throughput, kept off the impact figures on purpose. The scope is in the sentence itself. */
 export const throughputNote =
-  "In 10 months on Dynamics 365 Contact Center I merged 500+ pull requests across three product organizations' codebases.";
+  "In my first 11 months on Dynamics 365 Contact Center I merged 700+ pull requests across three product organizations' codebases.";
 
 /** Code I hadn't worked in before and shipped in anyway, mostly within weeks. */
 export const newTerritory: WorkflowItem[] = [

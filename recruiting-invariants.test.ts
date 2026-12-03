@@ -37,11 +37,11 @@ test("official title stays Software Engineer II", () => {
 test("homepage and résumé lead with product engineering", () => {
   assert.match(site.headline, /end-to-end/);
   assert.match(site.headline, /React/);
-  assert.doesNotMatch(site.headline, /pull request|500\+|coding agents/i);
+  assert.doesNotMatch(site.headline, /pull request|\d00\+|coding agents/i);
   assert.doesNotMatch(`${site.headline} ${site.intro} ${site.description}`, /AI-native|coding agents/i);
   assert.match(resumeSummary, /React, TypeScript, enterprise SaaS/);
   assert.match(resumeSummary, /Software Engineer II/);
-  assert.doesNotMatch(resumeSummary, /500\+/);
+  assert.doesNotMatch(resumeSummary, /\d00\+/);
   assert.equal(site.specialization, "Full-Stack Software Engineer");
 });
 
@@ -58,9 +58,9 @@ test("impact figures stay scoped to one project each", () => {
 });
 
 test("AI throughput is secondary and scoped to one team and period", () => {
-  assert.match(throughputNote, /500\+/);
-  assert.match(throughputNote, /In 10 months on Dynamics 365 Contact Center/);
-  assert.equal(impactFigures.some((figure) => /500\+|pull request/i.test(JSON.stringify(figure))), false);
+  assert.match(throughputNote, /700\+/);
+  assert.match(throughputNote, /In my first 11 months on Dynamics 365 Contact Center/);
+  assert.equal(impactFigures.some((figure) => /\d00\+|pull request/i.test(JSON.stringify(figure))), false);
 });
 
 test("hiring managers can open the Contact Center case study in one click", () => {

@@ -86,7 +86,7 @@ export const projects: Project[] = [
     summary:
       "I built the customer-facing Live Chat Widget into Copilot Studio's agent test chat, then moved two products onto one chat renderer and one configuration contract.",
     period: "2026 to present",
-    updated: "2026-11-23",
+    updated: "2026-12-02",
     role: "Software Engineer II",
     status: "Current work",
     format: "case-study",
@@ -183,7 +183,8 @@ export const projects: Project[] = [
         heading: "On call, and the services behind the widget",
         paragraphs: [
           "I took the live chat service's on-call rotation. I root-caused a high-severity outage within about an hour, wrote the RCA, and changed the C# messaging service so a failed background write no longer stops a chat from starting. The alert I built would have fired 11 minutes before existing monitoring.",
-          "In all I shipped 10+ C#/.NET fixes to the messaging and orchestration services. One covered failed AI dialogs: the customer's next message used to get no reply, and now the failure becomes a plain message and the session re-arms so a retry gets an answer.",
+          "I took the rotation again over Thanksgiving and Black Friday week in 2026, and the service had no outage. One page came in at night: I had a bug filed 17 minutes later, and the fix merged the next day. I also retuned the monitors that were paging for things nobody needed to act on.",
+          "In all I've merged 25+ C#/.NET changes to the messaging, orchestration, and routing services, most of them from incidents I worked. One covered failed AI dialogs: the customer's next message used to get no reply, and now the failure becomes a plain message and the session re-arms so a retry gets an answer.",
         ],
       },
       {
@@ -191,7 +192,8 @@ export const projects: Project[] = [
         paragraphs: [
           "Some of this work is public. In Microsoft's chat SDK repositories on GitHub I shipped official releases, including the chat widget's 2.0.0, security fixes across five packages, and hotfix workflows with OIDC trusted publishing to npm.",
           "I also took over the official release pipelines for the iOS, Android, and React Native chat SDKs, which had no owner. Releases had been published to GitHub and Maven Central by hand. They now publish only after a green build from the main or release branch, versions come from a checked-in source of truth, and a failed Maven Central publish stops the release.",
-          "In November 2026 I led the repair that got those pipelines publishing again, with code signing and SBOM validation on the Android build. They released the React Native core package and version 1.2.0 of the Android widget to Maven Central, plus an iOS prerelease.",
+          "In November 2026 I led the repair that got those pipelines publishing again, with code signing and SBOM validation on the Android build. They released the React Native core package and version 1.2.0 of the Android widget to Maven Central, the first new versions of either there since 0.0.15 and 1.1.30, plus an iOS prerelease.",
+          "Since then the pipelines write the native SDKs' release notes themselves, and a run fails if the JavaScript bundle didn't build. A round of iOS fixes followed: the chat keeps its header and actions on screen at large text sizes, and its colors and icons survive a switch between light and dark.",
           "Recent fixes in the public SDKs cap token-renewal retries, so a renewal that keeps failing stops and tells the app instead of looping.",
         ],
       },

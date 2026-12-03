@@ -69,7 +69,7 @@ export const engineeringDomains: EngineeringDomain[] = [
         projectSlug: "dynamics-365-contact-center",
       },
       {
-        text: "Shipped 10+ C#/.NET fixes to the live chat messaging and orchestration services.",
+        text: "Merged 25+ C#/.NET changes to the live chat messaging, orchestration, and routing services.",
         projectSlug: "dynamics-365-contact-center",
       },
       {

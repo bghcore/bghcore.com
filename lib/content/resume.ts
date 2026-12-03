@@ -87,16 +87,16 @@ export const resumePositions: ResumePosition[] = [
           {
             lead: "Took the live chat service's on-call rotation.",
             detail:
-              "Root-caused a high-severity outage within about an hour, wrote the RCA, removed the failure mode in the C# messaging service, and built an alert that would have fired 11 minutes before existing monitoring.",
+              "Root-caused a high-severity outage within about an hour, wrote the RCA, removed the failure mode in the C# messaging service, and built an alert that would have fired 11 minutes before existing monitoring. Covered a second week over Thanksgiving and Black Friday with no outage.",
           },
           {
-            lead: "Shipped 10+ C#/.NET fixes to the messaging and orchestration services,",
+            lead: "Merged 25+ C#/.NET changes to the messaging, orchestration, and routing services,",
             detail: "including recovery from a failed AI dialog that had left customers' chat sessions silent.",
           },
           {
             lead: "Took over the iOS, Android, and React Native SDK release pipelines,",
             detail:
-              "which had no owner and published by hand. Releases now publish only after a green build, versions come from a checked-in source of truth, and a failed Maven Central publish stops the release. In November 2026 they shipped the Android widget 1.2.0 to Maven Central with code signing and SBOM validation.",
+              "which had no owner and published by hand. Releases now publish only after a green build, versions come from a checked-in source of truth, and a failed Maven Central publish stops the release. In November 2026 they shipped the Android widget 1.2.0 to Maven Central with code signing and SBOM validation, and they now generate the native SDKs' release notes.",
           },
         ],
       },
