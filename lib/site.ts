@@ -36,7 +36,7 @@ export const site = {
     width: 800,
     height: 1000,
     widths: [360, 640, 960],
-    alt: "Bradley Hanson, smiling, in a green suit outdoors",
+    alt: "Bradley Hanson, smiling, in a dark red cable-knit sweater against a plain wall",
   },
   description:
     "Bradley Hanson is a Software Engineer II at Microsoft in the Greater Seattle Area. He builds enterprise products end to end in React and TypeScript, from customer-facing interfaces and SDKs to the services behind them.",
