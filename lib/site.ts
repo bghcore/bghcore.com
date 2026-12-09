@@ -52,10 +52,10 @@ export const site = {
  * entry when you edit that page's copy. Project pages carry their own date in projects.ts.
  */
 export const pageUpdated = {
-  "/": "2026-12-02",
-  "/work/": "2026-12-02",
+  "/": "2026-12-08",
+  "/work/": "2026-12-08",
   "/about/": "2026-12-02",
-  "/resume/": "2026-12-02",
+  "/resume/": "2026-12-08",
   "/privacy/": "2026-11-01",
 } as const;
 

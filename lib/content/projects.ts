@@ -86,7 +86,7 @@ export const projects: Project[] = [
     summary:
       "I built the customer-facing Live Chat Widget into Copilot Studio's agent test chat, then moved two products onto one chat renderer and one configuration contract.",
     period: "2026 to present",
-    updated: "2026-12-02",
+    updated: "2026-12-08",
     role: "Software Engineer II",
     status: "Current work",
     format: "case-study",
@@ -134,13 +134,13 @@ export const projects: Project[] = [
         paragraphs: [
           "I joined Dynamics 365 Contact Center in January 2026 and started on a new agent desktop, where I led frontend architecture. I migrated it to Fluent UI v9 in one 243-file PR, moved it to a single state store, built a three-tier Playwright test architecture, and added a localization check that fails the build if hardcoded text comes back.",
           "I also embedded that desktop inside Salesforce, with a host-bridge postMessage protocol and a manual PKCE token exchange through Salesforce's iframe sandbox.",
-          "Then I handed the desktop off to a much larger team. Four months later, none of the files I created had been rewritten, and about two-thirds of the new team's commits built on them.",
+          "Then I handed the desktop off to a much larger team. Six months later, other engineers had made about 1,500 commits to it, and six in ten of those commits touched files I created.",
         ],
       },
       {
-        heading: "Six weeks from an empty repository",
+        heading: "Six weeks to a CDN",
         paragraphs: [
-          "The Copilot Studio integration started as an empty repository. Six weeks later it was deploying to a CDN: new React packages, a TypeScript SDK for the orchestration service's WebSocket and SSE protocol, and its own release pipeline, routing to 13 production regions.",
+          "The integration started from the widget I had already been working on. I refactored it to run on a new backend and embedded it in the product. Six weeks after the first pull request it was deploying to a CDN: new React packages, a TypeScript SDK for the orchestration service's WebSocket and SSE protocol, and its own release pipeline, routing to 13 production regions.",
           "There was no client to build the SDK on, so I reverse-engineered the protocol with a local simulator.",
           "The work crossed two repositories owned by different product organizations. I implemented the embed protocol on both sides, in the Copilot Studio host and in the widget.",
         ],
@@ -175,15 +175,16 @@ export const projects: Project[] = [
           "Microsoft showed both chat surfaces in its Ignite 2026 session on Contact Center Intelligence. The agent test chat I worked on is on screen at about 5:40 in the recording, and the customer-facing widget at about 20:20. They look different and share one renderer.",
           "I followed it through the preview. When the first weeks of real traffic showed what the telemetry couldn't explain, I added session telemetry on both sides of the iframe: why a session ended, turns that got no answer, and why a send failed.",
           "I also owned quality on the shipping widget. I debugged its opening animation frame by frame (it painted one frame at the size of the chat button) and fixed attachments and transcript ordering. Customers run release branches, so many of these fixes also went out as cherry-picks, and that only works if each change is small and safe on its own.",
-          "The new version of the widget also needed an end-to-end regression suite it could trust. In October about half of its tests passed in the pre-production environment. I replaced the scenarios that no longer matched the product and fixed the rest, most of them myself and some with a teammate, and since early November every enabled test has passed there daily. One of the new checks caught a real bug in transcript handling.",
+          "The previous version of the widget, which customers still run, was built from a repository of its own. I moved it into the team's main repository and fixed its tests and deployment there, and since November 2026 every production release of it has shipped from the main repository.",
+          "The new version of the widget also needed an end-to-end regression suite it could trust. In October about half of its tests passed in the pre-production environment. I replaced the scenarios that no longer matched the product and fixed the rest, most of them myself and some with a teammate, and since early November at least 98.9% of them have passed on every complete run. One of the new checks caught a real bug in transcript handling.",
           "Some of the fixes were for accessibility. Screen readers now announce new messages and sent files across minimize and restore, read Adaptive Cards that carry no speech text, and ignore the host page while the widget is fullscreen. Citation numbers sit inside the control so voice-control users can target them.",
         ],
       },
       {
         heading: "On call, and the services behind the widget",
         paragraphs: [
-          "I took the live chat service's on-call rotation. I root-caused a high-severity outage within about an hour, wrote the RCA, and changed the C# messaging service so a failed background write no longer stops a chat from starting. The alert I built would have fired 11 minutes before existing monitoring.",
-          "I took the rotation again over Thanksgiving and Black Friday week in 2026, and the service had no outage. One page came in at night: I had a bug filed 17 minutes later, and the fix merged the next day. I also retuned the monitors that were paging for things nobody needed to act on.",
+          "I took the live chat service's on-call rotation. I root-caused a high-severity outage within about an hour, drafted the RCA, and changed the C# messaging service so a failed background write no longer stops a chat from starting. The alert I built would have fired 11 minutes before existing monitoring.",
+          "I took the rotation again over Thanksgiving and Black Friday week in 2026. One page came in at night: I had a bug filed 17 minutes later, and the fix merged the next day. I also retuned the monitors that were paging for things nobody needed to act on.",
           "In all I've merged 25+ C#/.NET changes to the messaging, orchestration, and routing services, most of them from incidents I worked. One covered failed AI dialogs: the customer's next message used to get no reply, and now the failure becomes a plain message and the session re-arms so a retry gets an answer.",
         ],
       },

@@ -29,8 +29,8 @@ export const careerPositions: CareerPosition[] = [
     highlights: [
       "Moved two products onto one shared React chat renderer and replaced three configuration models with one versioned TypeScript contract.",
       "Designed the embed's security boundary on both sides of two repositories, so no credential enters the widget's iframe.",
-      "Built the production Live Chat Widget into Copilot Studio's agent test chat, from an empty repository to CDN deployment in six weeks, with a release pipeline routing to 13 production regions. It reached public preview in October 2026 and is now generally available.",
-      "Took the live chat service's on-call rotation twice, removed the C# failure mode behind a high-severity outage, and covered Thanksgiving and Black Friday week with no outage.",
+      "Built the production Live Chat Widget into Copilot Studio's agent test chat, from the first pull request to CDN deployment in six weeks, with a release pipeline routing to 13 production regions. It reached public preview in October 2026 and is now generally available.",
+      "Took the live chat service's on-call rotation twice, including Thanksgiving and Black Friday week, and removed the C# failure mode behind a high-severity outage.",
       "Took over the unowned release pipelines for the iOS, Android, and React Native chat SDKs, and moved their releases from hand publishing to the official pipelines.",
       "Earlier in 2026, led frontend architecture for a new agent desktop and embedded it inside Salesforce.",
     ],
@@ -118,7 +118,7 @@ export const impactFigures: ImpactFigure[] = [
 
 /** Published outcomes that stay in prose so the homepage grid does not turn into a wall of numbers. */
 export const impactNote =
-  "Services Hub 2.0 support case creation, which I delivered in about three months, was piloted to about 4,000 users. The Copilot Studio chat integration went from an empty repository to CDN deployment in six weeks.";
+  "Services Hub 2.0 support case creation, which I delivered in about three months, was piloted to about 4,000 users. The Copilot Studio chat integration went from its first pull request to CDN deployment in six weeks.";
 
 export const education = {
   school: "University of Wisconsin–Eau Claire",
